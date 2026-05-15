@@ -18,7 +18,7 @@ To get started with our E-commerce Backend App, follow these steps:
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/Shittu24/ecommerce-backend.git
+   git clone https://github.com/padmanjani-Gorrela/ecommerce-backend.git
    cd ecommerce-backend
 
 2. **Set up MySQL Database:**
@@ -135,4 +135,4 @@ Contributions are welcome! If you'd like to contribute to this project, please f
   
 
 ## Contact
-For questions or support, please contact [Ibrahim](mailto:ibrahimshittu007@gmail.com).
+For questions or support, please contact [Anjani](mailto:padmanjanigorrela55@gmail.com).
